@@ -1,0 +1,30 @@
+{
+  "민조_차트_트레이딩": {
+    "name": "민조 차트 트레이딩",
+    "base_mode": "CHART_ONLY",
+    "params": {
+      "buy_score_threshold": 70,
+      "confirm_wait_sec": 180,
+      "fomo_block_pct": 15,
+      "reentry_discount_pct": 5,
+      "add_buy_drop_pct": 3,
+      "cooldown_same_coin_sec": 14400,
+      "sell_score_threshold": 35,
+      "stop_loss_pct": 6,
+      "take_profit_pct": 12,
+      "trailing_stop_pct": 4,
+      "stale_hours": 24,
+      "max_invest_ratio": 100,
+      "per_coin_max_ratio": 20,
+      "cash_reserve_pct": 0,
+      "split_buy_count": 3,
+      "split_sell_count": 3,
+      "check_interval_sec": 60,
+      "max_coins": 30,
+      "min_daily_volume_krw": 20,
+      "use_chart_analyzer": true,
+      "max_trades_per_hour": 20,
+      "consecutive_loss_cooldown_hours": 24
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "positions": {
+    "KRW-AVAX": {
+      "ticker": "KRW-AVAX",
+      "avg_price": 14304.99790235,
+      "quantity": 3.97009267,
+      "buy_time": 1775461769.223775,
+      "highest_price": 14304.99790235,
+      "split_count": 1,
+      "total_invested": 56792.16731648511
+    },
+    "KRW-FLOCK": {
+      "ticker": "KRW-FLOCK",
+      "avg_price": 80.7,
+      "quantity": 335.86454869,
+      "buy_time": 1775461769.224824,
+      "highest_price": 80.7,
+      "split_count": 1,
+      "total_invested": 27104.269079283
+    },
+    "KRW-MMT": {
+      "ticker": "KRW-MMT",
+      "avg_price": 209.0,
+      "quantity": 141.71571094,
+      "buy_time": 1775461769.225027,
+      "highest_price": 209.0,
+      "split_count": 1,
+      "total_invested": 29618.58358646
+    },
+    "KRW-TRUST": {
+      "ticker": "KRW-TRUST",
+      "avg_price": 110.0,
+      "quantity": 501.71335895,
+      "buy_time": 1775461769.225172,
+      "highest_price": 110.0,
+      "split_count": 1,
+      "total_invested": 55188.4694845
+    }
+  },
+  "daily_pnl": 0.0,
+  "daily_reset_time": 1775461769.1422122,
+  "sell_log": {},
+  "consecutive_losses": 0,
+  "loss_cooldown_until": 0.0,
+  "trade_log": [
+    {
+      "time": 1775461769.223768,
+      "ticker": "KRW-AVAX",
+      "action": "buy"
+    },
+    {
+      "time": 1775461769.224821,
+      "ticker": "KRW-FLOCK",
+      "action": "buy"
+    },
+    {
+      "time": 1775461769.2250261,
+      "ticker": "KRW-MMT",
+      "action": "buy"
+    },
+    {
+      "time": 1775461769.2251709,
+      "ticker": "KRW-TRUST",
+      "action": "buy"
+    }
+  ],
+  "daily_history": {}
+}
